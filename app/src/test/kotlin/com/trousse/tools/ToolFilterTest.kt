@@ -31,9 +31,9 @@ class ToolFilterTest {
 
     @Test
     fun `applies the category to favorites as well`() {
-        val sections = filter(category = ToolCategory.AUDIO, favorites = setOf(Tool.RULER, Tool.TONE))
-        assertEquals(listOf(Tool.TONE), sections.favorites)
-        assertEquals(listOf(Tool.SOUND_METER, Tool.TUNER), sections.others)
+        val sections = filter(category = ToolCategory.AUDIO, favorites = setOf(Tool.RULER, Tool.TUNER))
+        assertEquals(listOf(Tool.TUNER), sections.favorites)
+        assertEquals(listOf(Tool.SOUND_METER), sections.others)
     }
 
     @Test

@@ -53,15 +53,9 @@
     <string name="tool_tuner">Tuner</string>
     <string name="tool_tuner_description">Pitch and spectrum</string>
     <string name="tool_tuner_keywords">frequency note guitar fft analyzer hz</string>
-    <string name="tool_tone">Tone generator</string>
-    <string name="tool_tone_description">20 Hz to 20,000 Hz</string>
-    <string name="tool_tone_keywords">frequency sine square triangle water eject</string>
     <string name="tool_converter">Unit converter</string>
     <string name="tool_converter_description">All units at once</string>
     <string name="tool_converter_keywords">length mass temperature area volume speed pressure data fuel</string>
-    <string name="tool_stopwatch">Stopwatch</string>
-    <string name="tool_stopwatch_description">Laps and interval timer</string>
-    <string name="tool_stopwatch_keywords">countdown workout time</string>
     <string name="tool_qr_alarm">QR alarms</string>
     <string name="tool_qr_alarm_description">Scan a code to stop the alarm</string>
     <string name="tool_qr_alarm_keywords">barcode wake clock morning</string>

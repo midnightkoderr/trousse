@@ -2,7 +2,7 @@
 
 An all-in-one hardware and sensor toolkit for Android. Trousse brings everyday utilities into one lightweight, ad-free, privacy-first app with a Material 3 interface. It is a spiritual successor to the classic Windows Phone "#1 ToolKit" app.
 
-> **Status:** Early development. The current scope is the specification in [trousse.md](trousse.md). The dashboard and the tools for measuring, light and vision are in place. The audio tools, the converter, the stopwatch and the QR alarms are not built yet.
+> **Status:** Early development. The current scope is the specification in [trousse.md](trousse.md). The dashboard and the tools for measuring, light and vision are in place. The audio tools, the converter and the QR alarms are not built yet.
 
 ## Tools
 
@@ -21,11 +21,9 @@ An all-in-one hardware and sensor toolkit for Android. Trousse brings everyday u
 **Sound and audio (planned)**
 - Decibel (dB) sound meter
 - Pitch tuner and spectrum analyzer
-- Tone and frequency generator
 
 **Converters, time and alarms (planned)**
 - Offline multi-unit converter
-- Stopwatch and interval timer
 - QR alarms (scan a chosen QR code or barcode to stop the alarm)
 
 ## Privacy

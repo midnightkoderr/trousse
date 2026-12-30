@@ -101,14 +101,6 @@ enum class Tool(
         keywords = R.string.tool_tuner_keywords,
         icon = R.drawable.ic_tuner,
     ),
-    TONE(
-        id = "tone",
-        category = ToolCategory.AUDIO,
-        title = R.string.tool_tone,
-        description = R.string.tool_tone_description,
-        keywords = R.string.tool_tone_keywords,
-        icon = R.drawable.ic_tone,
-    ),
     CONVERTER(
         id = "converter",
         category = ToolCategory.CONVERTERS,
@@ -116,14 +108,6 @@ enum class Tool(
         description = R.string.tool_converter_description,
         keywords = R.string.tool_converter_keywords,
         icon = R.drawable.ic_converter,
-    ),
-    STOPWATCH(
-        id = "stopwatch",
-        category = ToolCategory.TIME,
-        title = R.string.tool_stopwatch,
-        description = R.string.tool_stopwatch_description,
-        keywords = R.string.tool_stopwatch_keywords,
-        icon = R.drawable.ic_stopwatch,
     ),
     QR_ALARM(
         id = "qr_alarm",
