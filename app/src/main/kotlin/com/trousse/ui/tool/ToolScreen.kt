@@ -13,6 +13,7 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
@@ -20,6 +21,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import com.trousse.R
 import com.trousse.tools.Tool
+import com.trousse.ui.alarm.QrAlarmTool
 import com.trousse.ui.audio.SoundMeterTool
 import com.trousse.ui.audio.TunerTool
 import com.trousse.ui.convert.ConverterTool
@@ -43,12 +45,14 @@ fun ToolScreen(tool: Tool, onBack: () -> Unit) {
         return
     }
 
+    // Leads to the previous page of a tool that has more than one
+    var innerBack by remember { mutableStateOf<(() -> Unit)?>(null) }
     Scaffold(
         topBar = {
             TopAppBar(
                 title = { Text(stringResource(tool.title)) },
                 navigationIcon = {
-                    IconButton(onClick = onBack) {
+                    IconButton(onClick = { (innerBack ?: onBack)() }) {
                         Icon(painterResource(R.drawable.ic_back), contentDescription = stringResource(R.string.back))
                     }
                 },
@@ -71,7 +75,7 @@ fun ToolScreen(tool: Tool, onBack: () -> Unit) {
             Tool.SOUND_METER -> SoundMeterTool(modifier)
             Tool.TUNER -> TunerTool(modifier)
             Tool.CONVERTER -> ConverterTool(modifier)
-            else -> ToolMessage(tool, stringResource(R.string.tool_not_ready), modifier)
+            Tool.QR_ALARM -> QrAlarmTool(onInnerBack = { innerBack = it }, modifier)
         }
     }
 }

@@ -15,7 +15,6 @@
     <string name="remove_favorite">Remove from favorites</string>
     <string name="tool_options">Tool options</string>
     <string name="pin_to_home_screen">Pin to home screen</string>
-    <string name="tool_not_ready">This tool is not in this version yet.</string>
 
     <string name="category_measure">Measure</string>
     <string name="category_light">Light &amp; Vision</string>
@@ -253,4 +252,42 @@
     <string name="alarm_emergency_hint">Type this sentence to stop the alarm without its code:</string>
     <string name="alarm_emergency_phrase">I am awake and out of bed, and I want to stop this alarm without scanning my code</string>
     <string name="alarm_stop">Stop the alarm</string>
+
+    <string name="cancel">Cancel</string>
+    <string name="alarm_introduction">These alarms ring until you scan a QR code or barcode of your choice. Put the code where you have to get up for it, for example on the bathroom mirror.</string>
+    <string name="alarm_add">Add alarm</string>
+    <string name="alarm_once">Once</string>
+    <string name="alarm_every_day">Every day</string>
+    <string name="alarm_snoozed_until">Snoozed until %1$s</string>
+    <string name="alarm_needs_test">Test its code to turn it on</string>
+    <string name="alarm_notifications_off">Notifications are off, so the scanner can\'t open when an alarm rings. You would have to open Trousse to stop it.</string>
+    <string name="alarm_full_screen_off">Trousse may not open the scanner over the lock screen. You would have to tap the notification of the alarm.</string>
+    <string name="alarm_label">Label</string>
+    <string name="alarm_sound">Alarm sound</string>
+    <string name="alarm_vibrate">Vibrate</string>
+    <string name="alarm_ramp">Get louder slowly</string>
+    <string name="alarm_snoozes">Snoozes of %1$d minutes</string>
+    <string name="alarm_timeout">Go silent by itself after</string>
+    <string name="alarm_off">Off</string>
+    <string name="alarm_seconds">%1$d s</string>
+    <string name="alarm_minutes">%1$d min</string>
+    <string name="alarm_times">%1$d×</string>
+    <string name="alarm_save">Save</string>
+    <string name="alarm_delete">Delete</string>
+    <string name="alarm_save_failed">The alarm could not be saved. The storage may be full.</string>
+    <string name="alarm_stays_off">The alarm stays off until you have tested its code.</string>
+    <string name="alarm_choose_hint">Scan the code that will stop the alarm.</string>
+    <string name="alarm_test_hint">Scan the same code again, where it will be when the alarm rings.</string>
+    <string name="alarm_code">Code to scan</string>
+    <string name="alarm_code_missing">Scan any QR code or barcode, or create a new QR code.</string>
+    <string name="alarm_code_untested">Test the code before you rely on it.</string>
+    <string name="alarm_code_works">The code works.</string>
+    <string name="alarm_code_scan">Scan a code</string>
+    <string name="alarm_code_create">Create a code</string>
+    <string name="alarm_code_test">Test the code</string>
+    <string name="alarm_code_keep">Save or print this code now. Trousse can\'t show it again.</string>
+    <string name="alarm_code_save">Save image</string>
+    <string name="alarm_code_print">Print</string>
+    <string name="alarm_code_saved">Saved to your pictures.</string>
+    <string name="alarm_code_not_saved">The image could not be saved.</string>
 </resources>
