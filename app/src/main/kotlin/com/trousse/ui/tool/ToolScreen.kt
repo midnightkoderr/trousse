@@ -16,6 +16,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import com.trousse.R
 import com.trousse.tools.Tool
+import com.trousse.ui.measure.CompassTool
 import com.trousse.ui.measure.LevelTool
 import com.trousse.ui.measure.RulerTool
 
@@ -42,6 +43,7 @@ fun ToolScreen(tool: Tool, onBack: () -> Unit) {
         when (tool) {
             Tool.RULER -> RulerTool(modifier)
             Tool.LEVEL -> LevelTool(modifier)
+            Tool.COMPASS -> CompassTool(modifier)
             else -> ToolMessage(tool, stringResource(R.string.tool_not_ready), modifier)
         }
     }

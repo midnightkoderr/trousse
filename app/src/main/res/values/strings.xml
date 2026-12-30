@@ -83,4 +83,29 @@
     <string name="level_set_zero">Set as zero</string>
     <string name="level_side">Side to side</string>
     <string name="level_front">Front to back</string>
+
+    <string name="no_compass_sensor">This device has no sensor that measures its heading.</string>
+    <string name="compass_heading">%1$d° %2$s</string>
+    <string name="compass_incline">Incline</string>
+    <string name="compass_accuracy">Accuracy</string>
+    <string name="compass_accuracy_high">High</string>
+    <string name="compass_accuracy_medium">Medium</string>
+    <string name="compass_accuracy_low">Low</string>
+    <string name="compass_calibrate">Move the device in a figure eight, away from metal and magnets.</string>
+    <string name="compass_magnetic">Magnetic north</string>
+    <string name="compass_true">True north</string>
+    <string name="compass_declination">Magnetic declination</string>
+    <string name="compass_declination_hint">Depends on where you are. Local maps show it.</string>
+    <string name="compass_degrees_east">%1$.1f° E</string>
+    <string name="compass_degrees_west">%1$.1f° W</string>
+    <string-array name="compass_directions">
+        <item>N</item>
+        <item>NE</item>
+        <item>E</item>
+        <item>SE</item>
+        <item>S</item>
+        <item>SW</item>
+        <item>W</item>
+        <item>NW</item>
+    </string-array>
 </resources>
