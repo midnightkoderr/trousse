@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Trousse</string>
+
+    <string name="back">Back</string>
+    <string name="more_options">More options</string>
+    <string name="wallpaper_colors">Wallpaper colors</string>
+
+    <string name="search_tools">Search tools</string>
+    <string name="clear_search">Clear search</string>
+    <string name="favorites">Favorites</string>
+    <string name="all_tools">All tools</string>
+    <string name="no_tools_found">No tools found</string>
+    <string name="add_favorite">Add to favorites</string>
+    <string name="remove_favorite">Remove from favorites</string>
+    <string name="tool_options">Tool options</string>
+    <string name="pin_to_home_screen">Pin to home screen</string>
+
+    <string name="category_measure">Measure</string>
+    <string name="category_light">Light &amp; Vision</string>
+    <string name="category_audio">Audio</string>
+    <string name="category_converters">Converters</string>
+    <string name="category_time">Time &amp; Alarms</string>
+
+    <string name="tool_ruler">Ruler</string>
+    <string name="tool_ruler_description">Millimeters and inches</string>
+    <string name="tool_ruler_keywords">length distance caliper cm mm inch</string>
+    <string name="tool_level">Bubble level</string>
+    <string name="tool_level_description">Level edges and surfaces</string>
+    <string name="tool_level_keywords">spirit flat pitch roll tilt</string>
+    <string name="tool_protractor">Protractor</string>
+    <string name="tool_protractor_description">Camera angles and plumb line</string>
+    <string name="tool_protractor_keywords">degrees slope plumb bob picture</string>
+    <string name="tool_compass">Compass</string>
+    <string name="tool_compass_description">Heading and incline</string>
+    <string name="tool_compass_keywords">north magnetic clinometer direction</string>
+    <string name="tool_flashlight">Flashlight</string>
+    <string name="tool_flashlight_description">Torch, SOS and screen light</string>
+    <string name="tool_flashlight_keywords">strobe morse lamp led</string>
+    <string name="tool_magnifier">Magnifier</string>
+    <string name="tool_magnifier_description">Read small print</string>
+    <string name="tool_magnifier_keywords">zoom contrast reader label serial</string>
+    <string name="tool_mirror">Mirror</string>
+    <string name="tool_mirror_description">Front camera with fill light</string>
+    <string name="tool_mirror_keywords">face selfie</string>
+    <string name="tool_color_picker">Color picker</string>
+    <string name="tool_color_picker_description">HEX, RGB and HSL</string>
+    <string name="tool_color_picker_keywords">colour swatch eyedropper</string>
+    <string name="tool_sound_meter">Sound meter</string>
+    <string name="tool_sound_meter_description">Loudness in decibels</string>
+    <string name="tool_sound_meter_keywords">db noise volume spl</string>
+    <string name="tool_tuner">Tuner</string>
+    <string name="tool_tuner_description">Pitch and spectrum</string>
+    <string name="tool_tuner_keywords">frequency note guitar fft analyzer hz</string>
+    <string name="tool_converter">Unit converter</string>
+    <string name="tool_converter_description">All units at once</string>
+    <string name="tool_converter_keywords">length mass temperature area volume speed pressure data fuel</string>
+    <string name="tool_qr_alarm">QR alarms</string>
+    <string name="tool_qr_alarm_description">Scan a code to stop the alarm</string>
+    <string name="tool_qr_alarm_keywords">barcode wake clock morning</string>
+
+    <string name="calibrate">Calibrate</string>
+    <string name="done">Done</string>
+    <string name="percent">%1$.1f%%</string>
+    <string name="millimeters">%1$.1f mm</string>
+    <string name="inches">%1$.2f in</string>
+    <string name="ruler_calibrate_hint">Lay the object on the outline and move the slider until the edges match.</string>
+    <string name="ruler_size">Size</string>
+    <string name="ruler_card">Bank card</string>
+    <string name="ruler_euro">1 euro coin</string>
+    <string name="ruler_quarter">US quarter</string>
+
+    <string name="reset">Reset</string>
+    <string name="degrees">%1$.1f°</string>
+    <string name="no_tilt_sensor">This device has no sensor that measures its tilt.</string>
+    <string name="level_set_zero">Set as zero</string>
+    <string name="level_side">Side to side</string>
+    <string name="level_front">Front to back</string>
+
+    <string name="no_compass_sensor">This device has no sensor that measures its heading.</string>
+    <string name="compass_heading">%1$d° %2$s</string>
+    <string name="compass_incline">Incline</string>
+    <string name="compass_accuracy">Accuracy</string>
+    <string name="compass_accuracy_high">High</string>
+    <string name="compass_accuracy_medium">Medium</string>
+    <string name="compass_accuracy_low">Low</string>
+    <string name="compass_calibrate">Move the device in a figure eight, away from metal and magnets.</string>
+    <string name="compass_magnetic">Magnetic north</string>
+    <string name="compass_true">True north</string>
+    <string name="compass_declination">Magnetic declination</string>
+    <string name="compass_declination_hint">Depends on where you are. Local maps show it.</string>
+    <string name="compass_degrees_east">%1$.1f° E</string>
+    <string name="compass_degrees_west">%1$.1f° W</string>
+    <string-array name="compass_directions">
+        <item>N</item>
+        <item>NE</item>
+        <item>E</item>
+        <item>SE</item>
+        <item>S</item>
+        <item>SW</item>
+        <item>W</item>
+        <item>NW</item>
+    </string-array>
+
+    <string name="no_camera">This device does not have the camera that this tool needs.</string>
+    <string name="camera_permission_reason">This tool needs the camera. Trousse never stores or sends pictures.</string>
+    <string name="camera_permission_allow">Allow camera</string>
+    <string name="open_settings">Open settings</string>
+    <string name="camera_failed">The camera is not available. Another app may be using it.</string>
+    <string name="frozen_picture">Frozen picture</string>
+
+    <string name="protractor_hold_upright">Hold the device upright to see the plumb line.</string>
+    <string name="protractor_horizontal">To horizontal</string>
+    <string name="protractor_vertical">To vertical</string>
+
+    <string name="close">Close</string>
+    <string name="brightness">Brightness</string>
+    <string name="hertz">%1$.1f Hz</string>
+    <string name="flashlight_missing">This device has no flash, but its screen can be a light.</string>
+    <string name="flashlight_steady">Steady</string>
+    <string name="flashlight_sos">SOS</string>
+    <string name="flashlight_strobe">Strobe</string>
+    <string name="flashlight_frequency">Flashes per second</string>
+    <string name="flashlight_strobe_warning">Flashing light can trigger seizures in people with photosensitive epilepsy.</string>
+    <string name="flashlight_level">%1$d of %2$d</string>
+    <string name="screen_light">Screen light</string>
+    <string name="screen_light_white">White</string>
+    <string name="screen_light_warm">Warm</string>
+
+    <string name="freeze">Freeze</string>
+    <string name="light">Light</string>
+    <string name="zoom">Zoom</string>
+    <string name="zoom_ratio">%1$.1f×</string>
+    <string name="filter_none">Normal</string>
+    <string name="filter_inverted">Inverted</string>
+    <string name="filter_black_on_white">High contrast</string>
+    <string name="filter_yellow_on_black">Yellow on black</string>
+
+    <string name="mirror_fill_light">Fill light</string>
+    <string name="exposure_value">%1$+.1f EV</string>
+
+    <string name="copy">Copy</string>
+
+    <string name="no_microphone">This device has no microphone.</string>
+    <string name="microphone_permission_reason">This tool needs the microphone. Trousse never stores or sends sound.</string>
+    <string name="microphone_permission_allow">Allow microphone</string>
+    <string name="microphone_failed">The microphone is not available. Another app may be using it, or its access is turned off.</string>
+
+    <string name="sound_db">%1$d dB</string>
+    <string name="sound_dbfs">%1$.1f dBFS</string>
+    <string name="sound_offset">%1$+.1f dB</string>
+    <string name="sound_min">Min</string>
+    <string name="sound_average">Average</string>
+    <string name="sound_max">Max</string>
+    <string name="sound_hint">The values are estimates. To calibrate, move the slider until the value matches a real sound meter.</string>
+
+    <string name="tuner_hint">Play or sing a note</string>
+    <string name="tuner_in_tune">In tune</string>
+    <string name="tuner_cents">%1$+d cents</string>
+    <string name="tuner_flat">Flat</string>
+    <string name="tuner_sharp">Sharp</string>
+    <string name="tuner_lowest">40 Hz</string>
+    <string name="tuner_highest">16 kHz</string>
+
+    <string name="units_length">Length</string>
+    <string name="units_mass">Mass</string>
+    <string name="units_temperature">Temperature</string>
+    <string name="units_area">Area</string>
+    <string name="units_volume">Volume</string>
+    <string name="units_speed">Speed</string>
+    <string name="units_pressure">Pressure</string>
+    <string name="units_data">Data</string>
+    <string name="units_fuel">Fuel economy</string>
+    <string name="unit_millimeter">Millimeters</string>
+    <string name="unit_centimeter">Centimeters</string>
+    <string name="unit_meter">Meters</string>
+    <string name="unit_kilometer">Kilometers</string>
+    <string name="unit_inch">Inches</string>
+    <string name="unit_foot">Feet</string>
+    <string name="unit_yard">Yards</string>
+    <string name="unit_mile">Miles</string>
+    <string name="unit_nautical_mile">Nautical miles</string>
+    <string name="unit_milligram">Milligrams</string>
+    <string name="unit_gram">Grams</string>
+    <string name="unit_kilogram">Kilograms</string>
+    <string name="unit_tonne">Tonnes</string>
+    <string name="unit_ounce">Ounces</string>
+    <string name="unit_pound">Pounds</string>
+    <string name="unit_stone">Stones</string>
+    <string name="unit_us_ton">US tons</string>
+    <string name="unit_celsius">Celsius</string>
+    <string name="unit_fahrenheit">Fahrenheit</string>
+    <string name="unit_kelvin">Kelvin</string>
+    <string name="unit_square_centimeter">Square centimeters</string>
+    <string name="unit_square_meter">Square meters</string>
+    <string name="unit_hectare">Hectares</string>
+    <string name="unit_square_kilometer">Square kilometers</string>
+    <string name="unit_square_inch">Square inches</string>
+    <string name="unit_square_foot">Square feet</string>
+    <string name="unit_acre">Acres</string>
+    <string name="unit_square_mile">Square miles</string>
+    <string name="unit_milliliter">Milliliters</string>
+    <string name="unit_liter">Liters</string>
+    <string name="unit_cubic_meter">Cubic meters</string>
+    <string name="unit_teaspoon">US teaspoons</string>
+    <string name="unit_tablespoon">US tablespoons</string>
+    <string name="unit_fluid_ounce">US fluid ounces</string>
+    <string name="unit_cup">US cups</string>
+    <string name="unit_pint">US pints</string>
+    <string name="unit_us_gallon">US gallons</string>
+    <string name="unit_uk_gallon">UK gallons</string>
+    <string name="unit_meter_per_second">Meters per second</string>
+    <string name="unit_kilometer_per_hour">Kilometers per hour</string>
+    <string name="unit_mile_per_hour">Miles per hour</string>
+    <string name="unit_knot">Knots</string>
+    <string name="unit_foot_per_second">Feet per second</string>
+    <string name="unit_pascal">Pascals</string>
+    <string name="unit_hectopascal">Hectopascals</string>
+    <string name="unit_kilopascal">Kilopascals</string>
+    <string name="unit_bar">Bars</string>
+    <string name="unit_psi">Pounds per square inch</string>
+    <string name="unit_atmosphere">Atmospheres</string>
+    <string name="unit_millimeter_of_mercury">Millimeters of mercury</string>
+    <string name="unit_inch_of_mercury">Inches of mercury</string>
+    <string name="unit_bit">Bits</string>
+    <string name="unit_byte">Bytes</string>
+    <string name="unit_kilobyte">Kilobytes</string>
+    <string name="unit_megabyte">Megabytes</string>
+    <string name="unit_gigabyte">Gigabytes</string>
+    <string name="unit_terabyte">Terabytes</string>
+    <string name="unit_kibibyte">Kibibytes</string>
+    <string name="unit_mebibyte">Mebibytes</string>
+    <string name="unit_gibibyte">Gibibytes</string>
+    <string name="unit_tebibyte">Tebibytes</string>
+    <string name="unit_liter_per_100_kilometers">Liters per 100 kilometers</string>
+    <string name="unit_kilometer_per_liter">Kilometers per liter</string>
+    <string name="unit_us_mile_per_gallon">Miles per US gallon</string>
+    <string name="unit_uk_mile_per_gallon">Miles per UK gallon</string>
+
+    <string name="converter_sign">Change sign</string>
+
+    <string name="alarm">Alarm</string>
+    <string name="alarm_channel_ringing">Ringing alarms</string>
+    <string name="alarm_channel_missed">Missed alarms</string>
+    <string name="alarm_ringing_text">Scan your code to stop the alarm</string>
+    <string name="alarm_missed_text">Missed. The alarm went silent after %1$d minutes.</string>
+    <string name="alarm_wrong_code">This is not the code of this alarm.</string>
+    <string name="alarm_snooze">Snooze %1$d min (%2$d left)</string>
+    <string name="alarm_cannot_scan">I can\'t scan the code</string>
+    <string name="alarm_back_to_scanner">Back to the scanner</string>
+    <string name="alarm_no_camera">Trousse may not use the camera. You can still stop the alarm with the button below.</string>
+    <string name="alarm_emergency_hint">Type this sentence to stop the alarm without its code:</string>
+    <string name="alarm_emergency_phrase">I am awake and out of bed, and I want to stop this alarm without scanning my code</string>
+    <string name="alarm_stop">Stop the alarm</string>
+
+    <string name="cancel">Cancel</string>
+    <string name="alarm_introduction">These alarms ring until you scan a QR code or barcode of your choice. Put the code where you have to get up for it, for example on the bathroom mirror.</string>
+    <string name="alarm_add">Add alarm</string>
+    <string name="alarm_once">Once</string>
+    <string name="alarm_every_day">Every day</string>
+    <string name="alarm_snoozed_until">Snoozed until %1$s</string>
+    <string name="alarm_needs_test">Test its code to turn it on</string>
+    <string name="alarm_notifications_off">Notifications are off, so the scanner can\'t open when an alarm rings. You would have to open Trousse to stop it.</string>
+    <string name="alarm_full_screen_off">Trousse may not open the scanner over the lock screen. You would have to tap the notification of the alarm.</string>
+    <string name="alarm_label">Label</string>
+    <string name="alarm_sound">Alarm sound</string>
+    <string name="alarm_vibrate">Vibrate</string>
+    <string name="alarm_ramp">Get louder slowly</string>
+    <string name="alarm_snoozes">Snoozes of %1$d minutes</string>
+    <string name="alarm_timeout">Go silent by itself after</string>
+    <string name="alarm_off">Off</string>
+    <string name="alarm_seconds">%1$d s</string>
+    <string name="alarm_minutes">%1$d min</string>
+    <string name="alarm_times">%1$d×</string>
+    <string name="alarm_save">Save</string>
+    <string name="alarm_delete">Delete</string>
+    <string name="alarm_save_failed">The alarm could not be saved. The storage may be full.</string>
+    <string name="alarm_stays_off">The alarm stays off until you have tested its code.</string>
+    <string name="alarm_choose_hint">Scan the code that will stop the alarm.</string>
+    <string name="alarm_test_hint">Scan the same code again, where it will be when the alarm rings.</string>
+    <string name="alarm_code">Code to scan</string>
+    <string name="alarm_code_missing">Scan any QR code or barcode, or create a new QR code.</string>
+    <string name="alarm_code_untested">Test the code before you rely on it.</string>
+    <string name="alarm_code_works">The code works.</string>
+    <string name="alarm_code_scan">Scan a code</string>
+    <string name="alarm_code_create">Create a code</string>
+    <string name="alarm_code_test">Test the code</string>
+    <string name="alarm_code_keep">Save or print this code now. Trousse can\'t show it again.</string>
+    <string name="alarm_code_save">Save image</string>
+    <string name="alarm_code_print">Print</string>
+    <string name="alarm_code_saved">Saved to your pictures.</string>
+    <string name="alarm_code_not_saved">The image could not be saved.</string>
+</resources>
