@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Trousse</string>
+
+    <string name="back">Back</string>
+    <string name="more_options">More options</string>
+    <string name="wallpaper_colors">Wallpaper colors</string>
+
+    <string name="search_tools">Search tools</string>
+    <string name="clear_search">Clear search</string>
+    <string name="favorites">Favorites</string>
+    <string name="all_tools">All tools</string>
+    <string name="no_tools_found">No tools found</string>
+    <string name="add_favorite">Add to favorites</string>
+    <string name="remove_favorite">Remove from favorites</string>
+    <string name="tool_options">Tool options</string>
+    <string name="pin_to_home_screen">Pin to home screen</string>
+    <string name="tool_not_ready">This tool is not in this version yet.</string>
+
+    <string name="category_measure">Measure</string>
+    <string name="category_light">Light &amp; Vision</string>
+    <string name="category_audio">Audio</string>
+    <string name="category_converters">Converters</string>
+    <string name="category_time">Time &amp; Alarms</string>
+
+    <string name="tool_ruler">Ruler</string>
+    <string name="tool_ruler_description">Millimeters and inches</string>
+    <string name="tool_ruler_keywords">length distance caliper cm mm inch</string>
+    <string name="tool_level">Bubble level</string>
+    <string name="tool_level_description">Level edges and surfaces</string>
+    <string name="tool_level_keywords">spirit flat pitch roll tilt</string>
+    <string name="tool_protractor">Protractor</string>
+    <string name="tool_protractor_description">Camera angles and plumb line</string>
+    <string name="tool_protractor_keywords">degrees slope plumb bob picture</string>
+    <string name="tool_compass">Compass</string>
+    <string name="tool_compass_description">Heading and incline</string>
+    <string name="tool_compass_keywords">north magnetic clinometer direction</string>
+    <string name="tool_flashlight">Flashlight</string>
+    <string name="tool_flashlight_description">Torch, SOS and screen light</string>
+    <string name="tool_flashlight_keywords">strobe morse lamp led</string>
+    <string name="tool_magnifier">Magnifier</string>
+    <string name="tool_magnifier_description">Read small print</string>
+    <string name="tool_magnifier_keywords">zoom contrast reader label serial</string>
+    <string name="tool_mirror">Mirror</string>
+    <string name="tool_mirror_description">Front camera with fill light</string>
+    <string name="tool_mirror_keywords">face selfie</string>
+    <string name="tool_color_picker">Color picker</string>
+    <string name="tool_color_picker_description">HEX, RGB and HSL</string>
+    <string name="tool_color_picker_keywords">colour swatch eyedropper</string>
+    <string name="tool_sound_meter">Sound meter</string>
+    <string name="tool_sound_meter_description">Loudness in decibels</string>
+    <string name="tool_sound_meter_keywords">db noise volume spl</string>
+    <string name="tool_tuner">Tuner</string>
+    <string name="tool_tuner_description">Pitch and spectrum</string>
+    <string name="tool_tuner_keywords">frequency note guitar fft analyzer hz</string>
+    <string name="tool_tone">Tone generator</string>
+    <string name="tool_tone_description">20 Hz to 20,000 Hz</string>
+    <string name="tool_tone_keywords">frequency sine square triangle water eject</string>
+    <string name="tool_converter">Unit converter</string>
+    <string name="tool_converter_description">All units at once</string>
+    <string name="tool_converter_keywords">length mass temperature area volume speed pressure data fuel</string>
+    <string name="tool_stopwatch">Stopwatch</string>
+    <string name="tool_stopwatch_description">Laps and interval timer</string>
+    <string name="tool_stopwatch_keywords">countdown workout time</string>
+    <string name="tool_qr_alarm">QR alarms</string>
+    <string name="tool_qr_alarm_description">Scan a code to stop the alarm</string>
+    <string name="tool_qr_alarm_keywords">barcode wake clock morning</string>
+</resources>
