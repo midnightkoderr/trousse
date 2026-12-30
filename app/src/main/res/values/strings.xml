@@ -154,4 +154,12 @@
     <string name="sound_average">Average</string>
     <string name="sound_max">Max</string>
     <string name="sound_hint">The values are estimates. To calibrate, move the slider until the value matches a real sound meter.</string>
+
+    <string name="tuner_hint">Play or sing a note</string>
+    <string name="tuner_in_tune">In tune</string>
+    <string name="tuner_cents">%1$+d cents</string>
+    <string name="tuner_flat">Flat</string>
+    <string name="tuner_sharp">Sharp</string>
+    <string name="tuner_lowest">40 Hz</string>
+    <string name="tuner_highest">16 kHz</string>
 </resources>

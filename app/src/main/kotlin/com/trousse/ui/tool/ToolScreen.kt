@@ -21,6 +21,7 @@ import androidx.compose.ui.res.stringResource
 import com.trousse.R
 import com.trousse.tools.Tool
 import com.trousse.ui.audio.SoundMeterTool
+import com.trousse.ui.audio.TunerTool
 import com.trousse.ui.light.ColorPickerTool
 import com.trousse.ui.light.FlashlightTool
 import com.trousse.ui.light.MagnifierTool
@@ -67,6 +68,7 @@ fun ToolScreen(tool: Tool, onBack: () -> Unit) {
             Tool.MIRROR -> MirrorTool(modifier)
             Tool.COLOR_PICKER -> ColorPickerTool(modifier)
             Tool.SOUND_METER -> SoundMeterTool(modifier)
+            Tool.TUNER -> TunerTool(modifier)
             else -> ToolMessage(tool, stringResource(R.string.tool_not_ready), modifier)
         }
     }
