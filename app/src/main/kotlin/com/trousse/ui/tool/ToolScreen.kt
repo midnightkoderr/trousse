@@ -11,11 +11,17 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import com.trousse.R
 import com.trousse.tools.Tool
+import com.trousse.ui.light.FlashlightTool
+import com.trousse.ui.light.ScreenLight
 import com.trousse.ui.measure.CompassTool
 import com.trousse.ui.measure.LevelTool
 import com.trousse.ui.measure.ProtractorTool
@@ -25,6 +31,12 @@ import com.trousse.ui.measure.RulerTool
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ToolScreen(tool: Tool, onBack: () -> Unit) {
+    var screenLight by rememberSaveable { mutableStateOf(false) }
+    if (screenLight) {
+        ScreenLight(onClose = { screenLight = false })
+        return
+    }
+
     Scaffold(
         topBar = {
             TopAppBar(
@@ -46,6 +58,7 @@ fun ToolScreen(tool: Tool, onBack: () -> Unit) {
             Tool.LEVEL -> LevelTool(modifier)
             Tool.COMPASS -> CompassTool(modifier)
             Tool.PROTRACTOR -> ProtractorTool(modifier)
+            Tool.FLASHLIGHT -> FlashlightTool(onScreenLight = { screenLight = true }, modifier)
             else -> ToolMessage(tool, stringResource(R.string.tool_not_ready), modifier)
         }
     }

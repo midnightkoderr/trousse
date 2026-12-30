@@ -119,4 +119,18 @@
     <string name="protractor_hold_upright">Hold the device upright to see the plumb line.</string>
     <string name="protractor_horizontal">To horizontal</string>
     <string name="protractor_vertical">To vertical</string>
+
+    <string name="close">Close</string>
+    <string name="brightness">Brightness</string>
+    <string name="hertz">%1$.1f Hz</string>
+    <string name="flashlight_missing">This device has no flash, but its screen can be a light.</string>
+    <string name="flashlight_steady">Steady</string>
+    <string name="flashlight_sos">SOS</string>
+    <string name="flashlight_strobe">Strobe</string>
+    <string name="flashlight_frequency">Flashes per second</string>
+    <string name="flashlight_strobe_warning">Flashing light can trigger seizures in people with photosensitive epilepsy.</string>
+    <string name="flashlight_level">%1$d of %2$d</string>
+    <string name="screen_light">Screen light</string>
+    <string name="screen_light_white">White</string>
+    <string name="screen_light_warm">Warm</string>
 </resources>
