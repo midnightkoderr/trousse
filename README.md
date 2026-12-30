@@ -2,7 +2,7 @@
 
 An all-in-one hardware and sensor toolkit for Android. Trousse brings everyday utilities into one lightweight, ad-free, privacy-first app with a Material 3 interface. It is a spiritual successor to the classic Windows Phone "#1 ToolKit" app.
 
-> **Status:** Early development. The current scope is the specification in [trousse.md](trousse.md). The dashboard and the tools for measuring, light and vision are in place. The audio tools, the converter and the QR alarms are not built yet.
+> **Status:** Early development. The current scope is the specification in [trousse.md](trousse.md). All of its tools are in place.
 
 ## Tools
 
@@ -18,13 +18,13 @@ An all-in-one hardware and sensor toolkit for Android. Trousse brings everyday u
 - Pocket mirror
 - Live color picker (HEX, RGB, HSL)
 
-**Sound and audio (planned)**
-- Decibel (dB) sound meter
+**Sound and audio**
+- Decibel (dB) sound meter (estimates that you can calibrate)
 - Pitch tuner and spectrum analyzer
 
-**Converters, time and alarms (planned)**
+**Converters, time and alarms**
 - Offline multi-unit converter
-- QR alarms (scan a chosen QR code or barcode to stop the alarm)
+- QR alarms (scan a chosen QR code or barcode to stop the alarm, or type a long sentence if you can't)
 
 ## Privacy
 
@@ -32,6 +32,7 @@ An all-in-one hardware and sensor toolkit for Android. Trousse brings everyday u
 - Permissions are requested only when the user opens a tool that needs them, never at launch.
 - Camera pictures, including frozen ones, only exist in memory and are never saved.
 - Audio is processed in memory only and is never saved to storage.
+- QR alarms store only a salted hash of their code. The image of a new QR code is only saved if you choose that.
 - No Google Play Services, ML Kit cloud dependencies or analytics SDKs.
 
 ## Requirements
