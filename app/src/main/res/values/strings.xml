@@ -76,4 +76,11 @@
     <string name="ruler_card">Bank card</string>
     <string name="ruler_euro">1 euro coin</string>
     <string name="ruler_quarter">US quarter</string>
+
+    <string name="reset">Reset</string>
+    <string name="degrees">%1$.1f°</string>
+    <string name="no_tilt_sensor">This device has no sensor that measures its tilt.</string>
+    <string name="level_set_zero">Set as zero</string>
+    <string name="level_side">Side to side</string>
+    <string name="level_front">Front to back</string>
 </resources>

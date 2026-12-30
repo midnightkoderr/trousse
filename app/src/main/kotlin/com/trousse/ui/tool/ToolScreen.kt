@@ -16,6 +16,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import com.trousse.R
 import com.trousse.tools.Tool
+import com.trousse.ui.measure.LevelTool
 import com.trousse.ui.measure.RulerTool
 
 /** The frame around every tool. */
@@ -40,6 +41,7 @@ fun ToolScreen(tool: Tool, onBack: () -> Unit) {
             .fillMaxSize()
         when (tool) {
             Tool.RULER -> RulerTool(modifier)
+            Tool.LEVEL -> LevelTool(modifier)
             else -> ToolMessage(tool, stringResource(R.string.tool_not_ready), modifier)
         }
     }
