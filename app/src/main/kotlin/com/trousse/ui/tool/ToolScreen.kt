@@ -20,6 +20,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import com.trousse.R
 import com.trousse.tools.Tool
+import com.trousse.ui.light.ColorPickerTool
 import com.trousse.ui.light.FlashlightTool
 import com.trousse.ui.light.MagnifierTool
 import com.trousse.ui.light.MirrorTool
@@ -63,6 +64,7 @@ fun ToolScreen(tool: Tool, onBack: () -> Unit) {
             Tool.FLASHLIGHT -> FlashlightTool(onScreenLight = { screenLight = true }, modifier)
             Tool.MAGNIFIER -> MagnifierTool(modifier)
             Tool.MIRROR -> MirrorTool(modifier)
+            Tool.COLOR_PICKER -> ColorPickerTool(modifier)
             else -> ToolMessage(tool, stringResource(R.string.tool_not_ready), modifier)
         }
     }
