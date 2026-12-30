@@ -133,4 +133,13 @@
     <string name="screen_light">Screen light</string>
     <string name="screen_light_white">White</string>
     <string name="screen_light_warm">Warm</string>
+
+    <string name="freeze">Freeze</string>
+    <string name="light">Light</string>
+    <string name="zoom">Zoom</string>
+    <string name="zoom_ratio">%1$.1f×</string>
+    <string name="filter_none">Normal</string>
+    <string name="filter_inverted">Inverted</string>
+    <string name="filter_black_on_white">High contrast</string>
+    <string name="filter_yellow_on_black">Yellow on black</string>
 </resources>
