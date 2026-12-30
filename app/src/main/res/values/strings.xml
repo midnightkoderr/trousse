@@ -142,4 +142,7 @@
     <string name="filter_inverted">Inverted</string>
     <string name="filter_black_on_white">High contrast</string>
     <string name="filter_yellow_on_black">Yellow on black</string>
+
+    <string name="mirror_fill_light">Fill light</string>
+    <string name="exposure_value">%1$+.1f EV</string>
 </resources>

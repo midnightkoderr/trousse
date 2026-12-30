@@ -22,6 +22,7 @@ import com.trousse.R
 import com.trousse.tools.Tool
 import com.trousse.ui.light.FlashlightTool
 import com.trousse.ui.light.MagnifierTool
+import com.trousse.ui.light.MirrorTool
 import com.trousse.ui.light.ScreenLight
 import com.trousse.ui.measure.CompassTool
 import com.trousse.ui.measure.LevelTool
@@ -61,6 +62,7 @@ fun ToolScreen(tool: Tool, onBack: () -> Unit) {
             Tool.PROTRACTOR -> ProtractorTool(modifier)
             Tool.FLASHLIGHT -> FlashlightTool(onScreenLight = { screenLight = true }, modifier)
             Tool.MAGNIFIER -> MagnifierTool(modifier)
+            Tool.MIRROR -> MirrorTool(modifier)
             else -> ToolMessage(tool, stringResource(R.string.tool_not_ready), modifier)
         }
     }
