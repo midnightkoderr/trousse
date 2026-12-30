@@ -36,6 +36,20 @@ class PreferencesRepositoryTest {
     }
 
     @Test
+    fun `stores the calibration of the tools`() = runBlocking {
+        val offsets = LevelOffsets(x = 0.4f, y = -1.2f, edge = 0.1f)
+        repository.setRulerScale(1.05f)
+        repository.setLevelOffsets(offsets)
+        repository.setTrueNorth(true)
+        repository.setDeclination(-3.5f)
+
+        assertEquals(
+            UserPreferences(rulerScale = 1.05f, levelOffsets = offsets, trueNorth = true, declination = -3.5f),
+            repository.preferences.first(),
+        )
+    }
+
+    @Test
     fun `ignores favorites that this version does not know`() = runBlocking {
         store.edit { it[stringSetPreferencesKey("favorites")] = setOf("ruler", "from_the_future") }
         assertEquals(setOf(Tool.RULER), repository.preferences.first().favorites)
