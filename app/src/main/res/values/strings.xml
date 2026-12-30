@@ -141,4 +141,9 @@
     <string name="exposure_value">%1$+.1f EV</string>
 
     <string name="copy">Copy</string>
+
+    <string name="no_microphone">This device has no microphone.</string>
+    <string name="microphone_permission_reason">This tool needs the microphone. Trousse never stores or sends sound.</string>
+    <string name="microphone_permission_allow">Allow microphone</string>
+    <string name="microphone_failed">The microphone is not available. Another app may be using it, or its access is turned off.</string>
 </resources>

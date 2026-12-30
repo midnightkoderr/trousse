@@ -12,6 +12,8 @@
 
     <!-- Requested when the user opens a camera tool, never at launch -->
     <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Requested when the user opens a sound tool, never at launch -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
 
     <!-- Every tool works on its own, so a device that lacks some hardware can still use the others -->
     <uses-feature
