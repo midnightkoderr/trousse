@@ -23,11 +23,10 @@ An all-in-one hardware and sensor toolkit for Android. Trousse brings everyday u
 - Pitch tuner and spectrum analyzer
 - Tone and frequency generator
 
-**Converters, tags and diagnostics**
+**Converters, time and alarms**
 - Offline multi-unit converter
-- NFC tag inspector and writer
-- QR and barcode generator and scanner
-- Stopwatch, interval timer and device diagnostics
+- Stopwatch and interval timer
+- QR alarms (scan a chosen QR code or barcode to stop the alarm)
 
 ## Privacy
 
