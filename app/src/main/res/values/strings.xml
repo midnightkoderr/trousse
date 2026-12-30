@@ -108,4 +108,11 @@
         <item>W</item>
         <item>NW</item>
     </string-array>
+
+    <string name="no_camera">This device does not have the camera that this tool needs.</string>
+    <string name="camera_permission_reason">This tool needs the camera. Trousse never stores or sends pictures.</string>
+    <string name="camera_permission_allow">Allow camera</string>
+    <string name="open_settings">Open settings</string>
+    <string name="camera_failed">The camera is not available. Another app may be using it.</string>
+    <string name="frozen_picture">Frozen picture</string>
 </resources>
