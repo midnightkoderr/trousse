@@ -239,4 +239,18 @@
     <string name="unit_uk_mile_per_gallon">Miles per UK gallon</string>
 
     <string name="converter_sign">Change sign</string>
+
+    <string name="alarm">Alarm</string>
+    <string name="alarm_channel_ringing">Ringing alarms</string>
+    <string name="alarm_channel_missed">Missed alarms</string>
+    <string name="alarm_ringing_text">Scan your code to stop the alarm</string>
+    <string name="alarm_missed_text">Missed. The alarm went silent after %1$d minutes.</string>
+    <string name="alarm_wrong_code">This is not the code of this alarm.</string>
+    <string name="alarm_snooze">Snooze %1$d min (%2$d left)</string>
+    <string name="alarm_cannot_scan">I can\'t scan the code</string>
+    <string name="alarm_back_to_scanner">Back to the scanner</string>
+    <string name="alarm_no_camera">Trousse may not use the camera. You can still stop the alarm with the button below.</string>
+    <string name="alarm_emergency_hint">Type this sentence to stop the alarm without its code:</string>
+    <string name="alarm_emergency_phrase">I am awake and out of bed, and I want to stop this alarm without scanning my code</string>
+    <string name="alarm_stop">Stop the alarm</string>
 </resources>

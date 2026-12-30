@@ -22,17 +22,18 @@ object ToolShortcuts {
     /** Asks the launcher to pin [tool]. The launcher then asks the user to confirm. */
     fun requestPin(context: Context, tool: Tool) {
         val title = context.getString(tool.title)
-        val intent = Intent(context, MainActivity::class.java)
-            .setAction(ACTION_OPEN_TOOL)
-            .putExtra(EXTRA_TOOL, tool.id)
         val shortcut = ShortcutInfoCompat.Builder(context, tool.id)
             .setShortLabel(title)
             .setLongLabel(title)
             .setIcon(IconCompat.createWithAdaptiveBitmap(drawIcon(context, tool)))
-            .setIntent(intent)
+            .setIntent(openIntent(context, tool))
             .build()
         ShortcutManagerCompat.requestPinShortcut(context, shortcut, null)
     }
+
+    fun openIntent(context: Context, tool: Tool): Intent = Intent(context, MainActivity::class.java)
+        .setAction(ACTION_OPEN_TOOL)
+        .putExtra(EXTRA_TOOL, tool.id)
 
     /** The tool that a shortcut's [intent] opens, or null for any other intent. */
     fun toolOf(intent: Intent?): Tool? =

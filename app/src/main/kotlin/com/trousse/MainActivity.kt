@@ -9,9 +9,11 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.trousse.alarm.AlarmService
 import com.trousse.tools.Tool
 import com.trousse.tools.ToolShortcuts
 import com.trousse.ui.TrousseApp
+import com.trousse.ui.alarm.AlarmActivity
 import com.trousse.ui.theme.TrousseTheme
 
 class MainActivity : ComponentActivity() {
@@ -37,6 +39,12 @@ class MainActivity : ComponentActivity() {
                 )
             }
         }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        // The scanner stays reachable without its notification
+        if (AlarmService.ringing.value != null) startActivity(Intent(this, AlarmActivity::class.java))
     }
 
     override fun onNewIntent(intent: Intent) {
