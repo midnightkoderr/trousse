@@ -6,6 +6,7 @@ import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.emptyPreferences
+import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
 import com.trousse.tools.Tool
 import java.io.IOException
@@ -13,9 +14,18 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.map
 
+/** The degrees to subtract from what the level measures: lying flat in both directions, and standing on an edge. */
+data class LevelOffsets(val x: Float = 0f, val y: Float = 0f, val edge: Float = 0f)
+
 data class UserPreferences(
     val favorites: Set<Tool> = emptySet(),
     val wallpaperColors: Boolean = true,
+    /** Corrects the pixel density that the device reports. */
+    val rulerScale: Float = 1f,
+    val levelOffsets: LevelOffsets = LevelOffsets(),
+    val trueNorth: Boolean = false,
+    /** Degrees from true north to magnetic north, positive to the east. */
+    val declination: Float = 0f,
 )
 
 class PreferencesRepository(private val store: DataStore<Preferences>) {
@@ -26,6 +36,14 @@ class PreferencesRepository(private val store: DataStore<Preferences>) {
             UserPreferences(
                 favorites = stored[FAVORITES].orEmpty().mapNotNull(Tool::fromId).toSet(),
                 wallpaperColors = stored[WALLPAPER_COLORS] ?: default.wallpaperColors,
+                rulerScale = stored[RULER_SCALE] ?: default.rulerScale,
+                levelOffsets = LevelOffsets(
+                    x = stored[LEVEL_X] ?: default.levelOffsets.x,
+                    y = stored[LEVEL_Y] ?: default.levelOffsets.y,
+                    edge = stored[LEVEL_EDGE] ?: default.levelOffsets.edge,
+                ),
+                trueNorth = stored[TRUE_NORTH] ?: default.trueNorth,
+                declination = stored[DECLINATION] ?: default.declination,
             )
         }
 
@@ -35,6 +53,18 @@ class PreferencesRepository(private val store: DataStore<Preferences>) {
     }
 
     suspend fun setWallpaperColors(enabled: Boolean) = edit { it[WALLPAPER_COLORS] = enabled }
+
+    suspend fun setRulerScale(scale: Float) = edit { it[RULER_SCALE] = scale }
+
+    suspend fun setLevelOffsets(offsets: LevelOffsets) = edit {
+        it[LEVEL_X] = offsets.x
+        it[LEVEL_Y] = offsets.y
+        it[LEVEL_EDGE] = offsets.edge
+    }
+
+    suspend fun setTrueNorth(enabled: Boolean) = edit { it[TRUE_NORTH] = enabled }
+
+    suspend fun setDeclination(degrees: Float) = edit { it[DECLINATION] = degrees }
 
     private suspend fun edit(change: (MutablePreferences) -> Unit) {
         try {
@@ -47,5 +77,11 @@ class PreferencesRepository(private val store: DataStore<Preferences>) {
     private companion object {
         val FAVORITES = stringSetPreferencesKey("favorites")
         val WALLPAPER_COLORS = booleanPreferencesKey("wallpaper_colors")
+        val RULER_SCALE = floatPreferencesKey("ruler_scale")
+        val LEVEL_X = floatPreferencesKey("level_x")
+        val LEVEL_Y = floatPreferencesKey("level_y")
+        val LEVEL_EDGE = floatPreferencesKey("level_edge")
+        val TRUE_NORTH = booleanPreferencesKey("true_north")
+        val DECLINATION = floatPreferencesKey("declination")
     }
 }
