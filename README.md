@@ -2,7 +2,7 @@
 
 An all-in-one hardware and sensor toolkit for Android. Trousse brings everyday utilities into one lightweight, ad-free, privacy-first app with a Material 3 interface. It is a spiritual successor to the classic Windows Phone "#1 ToolKit" app.
 
-> **Status:** Early development. The current scope is the specification in [trousse.md](trousse.md). The README will be updated as features land.
+> **Status:** Early development. The current scope is the specification in [trousse.md](trousse.md). The dashboard with search, categories, favorites and home screen shortcuts is in place. The tools themselves are not built yet.
 
 ## Tools (planned)
 
