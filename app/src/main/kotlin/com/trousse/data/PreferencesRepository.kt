@@ -26,6 +26,8 @@ data class UserPreferences(
     val trueNorth: Boolean = false,
     /** Degrees from true north to magnetic north, positive to the east. */
     val declination: Float = 0f,
+    /** Decibels to add to what the sound meter measures. */
+    val soundOffset: Float = 0f,
 )
 
 class PreferencesRepository(private val store: DataStore<Preferences>) {
@@ -44,6 +46,7 @@ class PreferencesRepository(private val store: DataStore<Preferences>) {
                 ),
                 trueNorth = stored[TRUE_NORTH] ?: default.trueNorth,
                 declination = stored[DECLINATION] ?: default.declination,
+                soundOffset = stored[SOUND_OFFSET] ?: default.soundOffset,
             )
         }
 
@@ -66,6 +69,8 @@ class PreferencesRepository(private val store: DataStore<Preferences>) {
 
     suspend fun setDeclination(degrees: Float) = edit { it[DECLINATION] = degrees }
 
+    suspend fun setSoundOffset(decibels: Float) = edit { it[SOUND_OFFSET] = decibels }
+
     private suspend fun edit(change: (MutablePreferences) -> Unit) {
         try {
             store.edit { change(it) }
@@ -83,5 +88,6 @@ class PreferencesRepository(private val store: DataStore<Preferences>) {
         val LEVEL_EDGE = floatPreferencesKey("level_edge")
         val TRUE_NORTH = booleanPreferencesKey("true_north")
         val DECLINATION = floatPreferencesKey("declination")
+        val SOUND_OFFSET = floatPreferencesKey("sound_offset")
     }
 }

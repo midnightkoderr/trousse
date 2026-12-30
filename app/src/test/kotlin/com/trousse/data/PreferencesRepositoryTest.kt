@@ -42,9 +42,16 @@ class PreferencesRepositoryTest {
         repository.setLevelOffsets(offsets)
         repository.setTrueNorth(true)
         repository.setDeclination(-3.5f)
+        repository.setSoundOffset(2.5f)
 
         assertEquals(
-            UserPreferences(rulerScale = 1.05f, levelOffsets = offsets, trueNorth = true, declination = -3.5f),
+            UserPreferences(
+                rulerScale = 1.05f,
+                levelOffsets = offsets,
+                trueNorth = true,
+                declination = -3.5f,
+                soundOffset = 2.5f,
+            ),
             repository.preferences.first(),
         )
     }

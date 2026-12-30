@@ -36,6 +36,10 @@ class ToolViewModel(private val repository: PreferencesRepository) : ViewModel()
         viewModelScope.launch { repository.setDeclination(degrees) }
     }
 
+    fun setSoundOffset(decibels: Float) {
+        viewModelScope.launch { repository.setSoundOffset(decibels) }
+    }
+
     companion object {
         val Factory = viewModelFactory {
             initializer { ToolViewModel((this[APPLICATION_KEY] as TrousseApplication).preferences) }

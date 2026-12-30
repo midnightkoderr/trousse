@@ -146,4 +146,12 @@
     <string name="microphone_permission_reason">This tool needs the microphone. Trousse never stores or sends sound.</string>
     <string name="microphone_permission_allow">Allow microphone</string>
     <string name="microphone_failed">The microphone is not available. Another app may be using it, or its access is turned off.</string>
+
+    <string name="sound_db">%1$d dB</string>
+    <string name="sound_dbfs">%1$.1f dBFS</string>
+    <string name="sound_offset">%1$+.1f dB</string>
+    <string name="sound_min">Min</string>
+    <string name="sound_average">Average</string>
+    <string name="sound_max">Max</string>
+    <string name="sound_hint">The values are estimates. To calibrate, move the slider until the value matches a real sound meter.</string>
 </resources>
