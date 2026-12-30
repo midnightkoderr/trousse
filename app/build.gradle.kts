@@ -71,6 +71,10 @@ dependencies {
     implementation(libs.androidx.camera.camera2)
     implementation(libs.androidx.camera.compose)
     implementation(libs.androidx.camera.lifecycle)
+    implementation(libs.androidx.print)
+    implementation(libs.zxing.core)
 
     testImplementation(libs.junit)
+    // Android includes this, but only as stubs in unit tests
+    testImplementation(libs.json)
 }
