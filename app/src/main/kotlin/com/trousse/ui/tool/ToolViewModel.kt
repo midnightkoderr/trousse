@@ -6,6 +6,8 @@ import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import com.trousse.TrousseApplication
+import com.trousse.convert.MeasureUnit
+import com.trousse.convert.UnitCategory
 import com.trousse.data.LevelOffsets
 import com.trousse.data.PreferencesRepository
 import com.trousse.data.UserPreferences
@@ -14,7 +16,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
-/** Keeps the calibration of the tools that have one. */
+/** Keeps the calibration and the choices of the tools that have some. */
 class ToolViewModel(private val repository: PreferencesRepository) : ViewModel() {
     /** Null until loaded. */
     val preferences: StateFlow<UserPreferences?> =
@@ -38,6 +40,14 @@ class ToolViewModel(private val repository: PreferencesRepository) : ViewModel()
 
     fun setSoundOffset(decibels: Float) {
         viewModelScope.launch { repository.setSoundOffset(decibels) }
+    }
+
+    fun setUnitCategory(category: UnitCategory) {
+        viewModelScope.launch { repository.setUnitCategory(category) }
+    }
+
+    fun setUnit(unit: MeasureUnit) {
+        viewModelScope.launch { repository.setUnit(unit) }
     }
 
     companion object {

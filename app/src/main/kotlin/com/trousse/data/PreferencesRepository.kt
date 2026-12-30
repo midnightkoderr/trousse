@@ -7,7 +7,10 @@ import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.core.floatPreferencesKey
+import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
+import com.trousse.convert.MeasureUnit
+import com.trousse.convert.UnitCategory
 import com.trousse.tools.Tool
 import java.io.IOException
 import kotlinx.coroutines.flow.Flow
@@ -28,6 +31,9 @@ data class UserPreferences(
     val declination: Float = 0f,
     /** Decibels to add to what the sound meter measures. */
     val soundOffset: Float = 0f,
+    val unitCategory: UnitCategory = UnitCategory.LENGTH,
+    /** The unit that the user last converted from in each category, if any. */
+    val units: Map<UnitCategory, MeasureUnit> = emptyMap(),
 )
 
 class PreferencesRepository(private val store: DataStore<Preferences>) {
@@ -47,6 +53,10 @@ class PreferencesRepository(private val store: DataStore<Preferences>) {
                 trueNorth = stored[TRUE_NORTH] ?: default.trueNorth,
                 declination = stored[DECLINATION] ?: default.declination,
                 soundOffset = stored[SOUND_OFFSET] ?: default.soundOffset,
+                unitCategory = UnitCategory.fromId(stored[UNIT_CATEGORY]) ?: default.unitCategory,
+                units = UnitCategory.entries.mapNotNull { category ->
+                    MeasureUnit.fromId(stored[unitKey(category)])?.let { category to it }
+                }.toMap(),
             )
         }
 
@@ -71,6 +81,10 @@ class PreferencesRepository(private val store: DataStore<Preferences>) {
 
     suspend fun setSoundOffset(decibels: Float) = edit { it[SOUND_OFFSET] = decibels }
 
+    suspend fun setUnitCategory(category: UnitCategory) = edit { it[UNIT_CATEGORY] = category.id }
+
+    suspend fun setUnit(unit: MeasureUnit) = edit { it[unitKey(unit.category)] = unit.id }
+
     private suspend fun edit(change: (MutablePreferences) -> Unit) {
         try {
             store.edit { change(it) }
@@ -89,5 +103,8 @@ class PreferencesRepository(private val store: DataStore<Preferences>) {
         val TRUE_NORTH = booleanPreferencesKey("true_north")
         val DECLINATION = floatPreferencesKey("declination")
         val SOUND_OFFSET = floatPreferencesKey("sound_offset")
+        val UNIT_CATEGORY = stringPreferencesKey("unit_category")
+
+        fun unitKey(category: UnitCategory) = stringPreferencesKey("unit_${category.id}")
     }
 }

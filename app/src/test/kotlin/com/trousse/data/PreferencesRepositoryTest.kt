@@ -3,6 +3,8 @@ package com.trousse.data
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringSetPreferencesKey
+import com.trousse.convert.MeasureUnit
+import com.trousse.convert.UnitCategory
 import com.trousse.tools.Tool
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
@@ -53,6 +55,21 @@ class PreferencesRepositoryTest {
                 soundOffset = 2.5f,
             ),
             repository.preferences.first(),
+        )
+    }
+
+    @Test
+    fun `stores one unit for each category`() = runBlocking {
+        repository.setUnitCategory(UnitCategory.MASS)
+        repository.setUnit(MeasureUnit.POUND)
+        repository.setUnit(MeasureUnit.GRAM)
+        repository.setUnit(MeasureUnit.MILE)
+
+        val preferences = repository.preferences.first()
+        assertEquals(UnitCategory.MASS, preferences.unitCategory)
+        assertEquals(
+            mapOf(UnitCategory.MASS to MeasureUnit.GRAM, UnitCategory.LENGTH to MeasureUnit.MILE),
+            preferences.units,
         )
     }
 
