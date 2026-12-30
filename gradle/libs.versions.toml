@@ -7,6 +7,7 @@ coreKtx = "1.20.0"
 lifecycle = "2.11.1"
 navigation = "2.10.2"
 datastore = "1.3.0"
+camera = "1.7.0"
 junit = "4.13.2"
 
 [libraries]
@@ -20,6 +21,9 @@ androidx-lifecycle-runtime-compose = { module = "androidx.lifecycle:lifecycle-ru
 androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycle" }
 androidx-navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "navigation" }
 androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore" }
+androidx-camera-camera2 = { module = "androidx.camera:camera-camera2", version.ref = "camera" }
+androidx-camera-compose = { module = "androidx.camera:camera-compose", version.ref = "camera" }
+androidx-camera-lifecycle = { module = "androidx.camera:camera-lifecycle", version.ref = "camera" }
 junit = { module = "junit:junit", version.ref = "junit" }
 
 [plugins]
