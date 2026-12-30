@@ -168,8 +168,9 @@ private fun SurfaceLevel(x: Float, y: Float) {
     }
 }
 
+/** An angle with a [label], as all tools show it. */
 @Composable
-private fun Angle(label: String, degrees: Float) {
+internal fun Angle(label: String, degrees: Float) {
     Column(horizontalAlignment = Alignment.CenterHorizontally) {
         Text(label, style = MaterialTheme.typography.labelLarge)
         Text(stringResource(R.string.degrees, roundToTenth(degrees)), style = MaterialTheme.typography.headlineMedium)

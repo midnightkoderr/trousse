@@ -115,4 +115,8 @@
     <string name="open_settings">Open settings</string>
     <string name="camera_failed">The camera is not available. Another app may be using it.</string>
     <string name="frozen_picture">Frozen picture</string>
+
+    <string name="protractor_hold_upright">Hold the device upright to see the plumb line.</string>
+    <string name="protractor_horizontal">To horizontal</string>
+    <string name="protractor_vertical">To vertical</string>
 </resources>
