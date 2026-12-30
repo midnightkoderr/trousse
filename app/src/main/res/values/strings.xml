@@ -65,4 +65,15 @@
     <string name="tool_qr_alarm">QR alarms</string>
     <string name="tool_qr_alarm_description">Scan a code to stop the alarm</string>
     <string name="tool_qr_alarm_keywords">barcode wake clock morning</string>
+
+    <string name="calibrate">Calibrate</string>
+    <string name="done">Done</string>
+    <string name="percent">%1$.1f%%</string>
+    <string name="millimeters">%1$.1f mm</string>
+    <string name="inches">%1$.2f in</string>
+    <string name="ruler_calibrate_hint">Lay the object on the outline and move the slider until the edges match.</string>
+    <string name="ruler_size">Size</string>
+    <string name="ruler_card">Bank card</string>
+    <string name="ruler_euro">1 euro coin</string>
+    <string name="ruler_quarter">US quarter</string>
 </resources>
